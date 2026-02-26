@@ -1,0 +1,72 @@
+/* 
+bem block element modifier
+bloque_elemento-modificador
+indice de clases
+.cards_main
+.cards_row
+
+
+*/
+//variables
+
+$color_fondo: #EBE1F2;
+$color_objetos: #AEB54E; 
+$color_letras: #F2F3E2;
+$color_p_A: #2E0F48;  //profundidad a
+$color_p_B: #707808;  //profundidad b
+$color_p_C: #7C549D;  //profundidad c
+
+
+
+.card_main {
+    box-shadow: 2px 5px 5px 0px $color_p_C;
+    border: $color_p_A;
+    border-width: 2px;
+    background-color: #2E0F48;
+    border-radius: 15px;
+    align-items: center;
+}
+
+.text_main {
+    text-justify: center;
+    color: $color_letras;
+}
+
+.main_input {
+    border: 2px solid;
+    background: $color_fondo
+
+}
+
+label {
+    position: absolute;
+    background: $color_fondo;
+    border-radius: 15px;
+    border: solid $color_p_C;
+    color: #F2F3E2;
+}
+
+.lateral_boton {
+    color: $color_fondo;
+    padding: 10px 50px;
+    display: flex;
+    border-radius: 20px;
+    border: solid $color_objetos;
+    background-color: $color_p_C;
+    justify-content: center;
+    align-items: center;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 5px 5px;
+}
+
+.p-5 {
+    display: flex;
+    justify-items: end;
+    
+}

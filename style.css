@@ -1,0 +1,59 @@
+/* 
+bem block element modifier
+bloque_elemento-modificador
+indice de clases
+.cards_main
+.cards_row
+
+
+*/
+.card_main {
+  box-shadow: 2px 5px 5px 0px #7C549D;
+  border: #2E0F48;
+  border-width: 2px;
+  background-color: #2E0F48;
+  border-radius: 15px;
+  align-items: center;
+}
+
+.text_main {
+  text-justify: center;
+  color: #F2F3E2;
+}
+
+.main_input {
+  border: 2px solid;
+  background: #EBE1F2;
+}
+
+label {
+  position: absolute;
+  background: #EBE1F2;
+  border-radius: 15px;
+  border: solid #7C549D;
+  color: #F2F3E2;
+}
+
+.lateral_boton {
+  color: #EBE1F2;
+  padding: 10px 50px;
+  display: flex;
+  border-radius: 20px;
+  border: solid #AEB54E;
+  background-color: #7C549D;
+  justify-content: center;
+  align-items: center;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 30px 5px 5px;
+}
+
+.p-5 {
+  display: flex;
+  justify-items: end;
+}/*# sourceMappingURL=style.css.map */
